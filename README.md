@@ -14,7 +14,7 @@
 
 <!-- Social badges -->
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ankush.kumar1026@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankush-kumar-8a43773b9)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankushshingari)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live-2ea44f?style=for-the-badge&logo=google-chrome&logoColor=white)](https://AnkushShingari.github.io)
 
 <br/>
