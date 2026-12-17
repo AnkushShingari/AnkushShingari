@@ -69,7 +69,7 @@
 
 ### 📂 Featured Projects
 
-<details open>
+<details>
 <summary><b>🌐 Web Applications & Tools</b></summary>
 <br/>
 
@@ -82,7 +82,7 @@
 
 </details>
 
-<details open>
+<details>
 <summary><b>🧩 WordPress & WooCommerce Plugins</b></summary>
 <br/>
 
