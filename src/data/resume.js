@@ -180,8 +180,7 @@ export const resume = {
     stack: "React.js, JavaScript, Cloudflare Pages",
     description: "Designed and deployed an optimized, fully responsive portfolio using reusable, modular React components.",
   },
-  practice: "Content and structure first. Reusable components, semantic markup and thoughtful motion — with clarity at the core.",
-  // Save your photo as public/portrait.jpeg. Until then the fallback link is used.
+  practice: "Understand the problem. Plan the solution. Build it efficiently.\nA development approach driven by system thinking, rapid learning, smart planning, and practical implementation — from intuitive frontend experiences to reliable backend solutions.",
   portrait: "/ankush-portrait.jpeg",
   portraitFallback: "/ankush-portrait.jpeg",
 };
