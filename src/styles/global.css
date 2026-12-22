@@ -101,7 +101,7 @@ h1 { font-size: 44px; font-weight: 550; line-height: 1.1; letter-spacing: -2px; 
 .summary-section > p { font-size: var(--fs-lg); color: var(--muted-foreground); line-height: 1.7; }
 
 /* Skills */
-.skill-groups { display: grid; grid-template-columns: 1.1fr 1.25fr 1fr; gap: 16px; }
+.skill-groups { display: grid; grid-template-columns: auto; gap: 16px; }
 .skill-group h3 { text-transform: uppercase; color: var(--muted-foreground); font-size: var(--fs-xs); font-weight: 400; letter-spacing: 1px; margin-bottom: 10px; }
 .category-mark { display: inline-block; width: 4px; height: 4px; background: var(--primary); opacity: .7; margin-right: 6px; }
 .skill-tags { display: flex; flex-wrap: wrap; gap: 6px; }
