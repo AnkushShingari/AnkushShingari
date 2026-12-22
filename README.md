@@ -30,10 +30,10 @@
 
 ### 💡 About Me
 
-> Passionate developer focused on building efficient, scalable, and user-centric web applications. I bridge the gap between custom backend logic and seamless frontend design.
+> Software developer with 3 years of experience in React.js, WordPress and PHP development. I build responsive interfaces, custom plugins, workflow automation and API integrations.
 
 - 🚀 **Specialty:** Building modern **React JS** frontends, clean **JavaScript**, **PHP** backends and **automation** workflows, including custom **WordPress** plugins and CMS solutions to solve unique business problems.
-- 🤝 **Open For:** Collaborating on frontend projects, automation tools, plugin development, and modern web architectures.
+- 🤝 **Open For:** Collaborating on frontend, backend projects, automation tools, plugin development, and modern web architectures.
 - 📫 **Contact:** Drop a line at [ankush.kumar1026@gmail.com](mailto:ankush.kumar1026@gmail.com).
 
 ---
