@@ -6,7 +6,7 @@
 <div align="center">
 
 <!-- Typing animation -->
-<a href="https://AnkushShingari.github.io">
+<a href="https://portfolio-yyn.pages.dev">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2EA44F&center=true&vCenter=true&width=640&lines=%F0%9F%91%8B+Hi%2C+I'm+Ankush+Kumar;Building+modern+React+JS+frontends;Writing+clean+JavaScript;Powering+backends+with+PHP;Automating+the+boring+stuff;Let's+build+something+great+together+%F0%9F%9A%80" alt="Typing animation" />
 </a>
 
@@ -15,7 +15,8 @@
 <!-- Social badges -->
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ankush.kumar1026@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankushshingari)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-2ea44f?style=for-the-badge&logo=google-chrome&logoColor=white)](https://AnkushShingari.github.io)
+[![Resume](https://img.shields.io/badge/Resume-Live-2ea44f?style=for-the-badge&logo=google-chrome&logoColor=white)](https://ankushshingari.pages.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-2ea44f?style=for-the-badge&logo=google-chrome&logoColor=white)](https://portfolio-yyn.pages.dev)
 
 <br/>
 
@@ -75,9 +76,9 @@
 
 | Project | Description | Links |
 | :--- | :--- | :--- |
-| **Personal Portfolio** | Fully responsive personal portfolio built with React JS and Tailwind CSS. | [GitHub](https://github.com/AnkushShingari/AnkushShingari) • [Live Demo](https://AnkushShingari.github.io) |
-| **MatchMind** | A fast-paced color matching game designed for testing speed, focus, and visual acuity. | [GitHub](https://github.com/AnkushShingari/MatchMind.git) • [Live Demo](https://ankushshingari.github.io/MatchMind/) |
-| **Animated SVG Text Generator** | Single-page app for customizing and generating animated SVG text effects on the fly. | [GitHub](https://github.com/AnkushShingari/Animated-SVG-Text-Generator) • [Live Demo](https://ankushshingari.github.io/Animated-SVG-Text-Generator/) |
+| **Personal Portfolio** | Fully responsive personal portfolio built with React JS and Tailwind CSS. | [GitHub](https://github.com/AnkushShingari/AnkushShingari) • [Live Demo](https://portfolio-yyn.pages.dev) |
+| **MatchMind** | A fast-paced color matching game designed for testing speed, focus, and visual acuity. | [GitHub](https://github.com/AnkushShingari/MatchMind.git) • [Live Demo](https://portfolio-yyn.pages.dev/MatchMind/) |
+| **Animated SVG Text Generator** | Single-page app for customizing and generating animated SVG text effects on the fly. | [GitHub](https://github.com/AnkushShingari/Animated-SVG-Text-Generator) • [Live Demo](https://portfolio-yyn.pages.dev/Animated-SVG-Text-Generator/) |
 | **Fitness Journey Tracker** | Interactive fitness tracker featuring dynamic forms, session management, and admin controls. | [GitHub](https://github.com/AnkushShingari/Fitness-Journey-Tracker) |
 
 </details>
