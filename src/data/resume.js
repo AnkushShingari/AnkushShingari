@@ -13,7 +13,7 @@ export const profile = {
   statement:
     "I'm Ankush — a software developer with an eye for the *front* *end.* React.js is where I craft interactive interfaces. WordPress and PHP are where I create custom websites and *plugins.* Workflow automation and API integrations round out my toolkit.",
   // Portfolio project link (website and PDF).
-  portfolioUrl: "https://portfolio-yyn.pages.dev",
+  portfolioUrl: "portfolio-ankushshingari.pages.dev",
   // "Open in web" link in the downloadable PDF. Replace this when the new address is ready.
   webResumeUrl: "https://ankushshingari.pages.dev",
   socials: [
