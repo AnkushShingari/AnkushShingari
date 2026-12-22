@@ -182,8 +182,8 @@ export const resume = {
   },
   practice: "Content and structure first. Reusable components, semantic markup and thoughtful motion — with clarity at the core.",
   // Save your photo as public/portrait.jpeg. Until then the fallback link is used.
-  portrait: "/portrait.jpeg",
-  portraitFallback: "https://ankush-builds-and-beyond.lovable.app/__l5e/assets-v1/051b5a9b-69da-4e58-81db-6019e1ca469b/ankush-about-portrait.jpeg",
+  portrait: "/ankush-portrait.jpeg",
+  portraitFallback: "/ankush-portrait.jpeg",
 };
 export const navigation = ["About", "Skills", "Experience", "Project", "Education", "Contact"];
 export function resolveTheme(saved, systemDark) {
