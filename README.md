@@ -33,7 +33,7 @@
 
 > Software developer with 3 years of experience in React.js, WordPress and PHP development. I build responsive interfaces, custom plugins, workflow automation and API integrations.
 
-- 🚀 **Specialty:** Building modern **React JS** frontends, clean **JavaScript**, **PHP** backends and **automation** workflows, including custom **WordPress** plugins and CMS solutions to solve unique business problems.
+- 🚀 **Specialty:** Building modern **React JS** websites, clean **JavaScript**, **Automation** workflows, including custom **WordPress** plugins, **PHP** backends and CMS solutions to solve unique business problems.
 - 🤝 **Open For:** Collaborating on frontend, backend projects, automation tools, plugin development, and modern web architectures.
 - 📫 **Contact:** Drop a line at [ankush.kumar1026@gmail.com](mailto:ankush.kumar1026@gmail.com).
 
@@ -71,27 +71,26 @@
 ### 📂 Featured Projects
 
 <details>
-<summary><b>🌐 Web Applications & Tools</b></summary>
+<summary><b>🌐 Web Applications & Tools</b> (click to expand)</summary>
 <br/>
 
 | Project | Description | Links |
 | :--- | :--- | :--- |
-| **Personal Portfolio** | Fully responsive personal portfolio built with React JS and Tailwind CSS. | [GitHub](https://github.com/AnkushShingari/AnkushShingari) • [Live Demo](https://portfolio-ankushshingari.pages.dev) |
+| **Personal Portfolio** | Fully responsive personal portfolio built with React JS and Tailwind CSS. | [GitHub](https://github.com/AnkushShingari/portfolio) • [Live Demo](https://portfolio-ankushshingari.pages.dev) |
 | **MatchMind** | A fast-paced color matching game designed for testing speed, focus, and visual acuity. | [GitHub](https://github.com/AnkushShingari/MatchMind.git) • [Live Demo](https://portfolio-ankushshingari.pages.dev/MatchMind/) |
 | **Animated SVG Text Generator** | Single-page app for customizing and generating animated SVG text effects on the fly. | [GitHub](https://github.com/AnkushShingari/Animated-SVG-Text-Generator) • [Live Demo](https://portfolio-ankushshingari.pages.dev/Animated-SVG-Text-Generator/) |
-| **Fitness Journey Tracker** | Interactive fitness tracker featuring dynamic forms, session management, and admin controls. | [GitHub](https://github.com/AnkushShingari/Fitness-Journey-Tracker) |
 
 </details>
 
 <details>
-<summary><b>🧩 WordPress & WooCommerce Plugins</b></summary>
+<summary><b>🧩 WordPress Plugins</b> (click to expand)</summary>
 <br/>
 
 | Plugin | Features | Repository |
 | :--- | :--- | :--- |
 | **WooCommerce Video Gallery Enhancer** | Adds embedded videos into product galleries with custom position control. | [GitHub Repository](https://github.com/AnkushShingari/WooCommerce-Video-Gallery-Enhancer) |
 | **WooCommerce Video Gallery Pro** | Premium extension adding custom thumbnail management to gallery videos. | [GitHub Repository](https://github.com/AnkushShingari/WooCommerce-Video-Gallery-Enhancer-pro) |
-| **Book Upload Manager** | Front-end file submission workflow; admin approvals automatically generate WooCommerce products. | [GitHub Repository](https://github.com/AnkushShingari/BookUploadManager) |
+| **Fitness Journey Tracker** | Interactive fitness tracker featuring dynamic forms, session management, and admin controls. | [GitHub Repository](https://github.com/AnkushShingari/Fitness-Journey-Tracker) |
 
 </details>
 
@@ -105,7 +104,6 @@
 </p>
 <p align="center">
   <a href="https://github.com/AnkushShingari/WooCommerce-Video-Gallery-Enhancer"><img src="https://stats-github-readme.vercel.app/api/pin/?username=AnkushShingari&repo=WooCommerce-Video-Gallery-Enhancer&theme=radical&hide_border=true" alt="Video Gallery Enhancer" /></a>
-  <a href="https://github.com/AnkushShingari/BookUploadManager"><img src="https://stats-github-readme.vercel.app/api/pin/?username=AnkushShingari&repo=BookUploadManager&theme=radical&hide_border=true" alt="Book Upload Manager" /></a>
 </p>
 
 </details>
