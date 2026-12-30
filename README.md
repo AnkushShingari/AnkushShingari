@@ -78,7 +78,7 @@
 | :--- | :--- | :--- |
 | **Personal Portfolio** | Fully responsive personal portfolio built with React JS and Tailwind CSS. | [GitHub](https://github.com/AnkushShingari/portfolio) • [Live Demo](https://portfolio-ankushshingari.pages.dev) |
 | **MatchMind** | A fast-paced color matching game designed for testing speed, focus, and visual acuity. | [GitHub](https://github.com/AnkushShingari/MatchMind.git) • [Live Demo](https://portfolio-ankushshingari.pages.dev/MatchMind/) |
-| **Animated SVG Text Generator** | Single-page app for customizing and generating animated SVG text effects on the fly. | [GitHub](https://github.com/AnkushShingari/Animated-SVG-Text-Generator) • [Live Demo](https://portfolio-ankushshingari.pages.dev/Animated-SVG-Text-Generator/) |
+| **SVG Motion Editor** | Build animated SVG compositions on a drag-and-drop canvas. | [GitHub](https://github.com/AnkushShingari/SVG-Motion-Editor) • [Live Demo](https://ankushshingari.github.io/SVG-Motion-Editor/) |
 
 </details>
 
